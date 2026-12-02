@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>왕허란(王鹤然) | 포트폴리오</title>
+<style>
+:root{color-scheme:light;--ink:#142e58;--muted:#42597a;--blue:#1747a0;--yellow:#ffe17b;--line:#cbdaf2}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f7ff;color:var(--ink);font-family:system-ui,"Malgun Gothic",sans-serif;line-height:1.65}
+a{color:var(--blue);text-underline-offset:.22em}
+button,.primary{font:inherit;font-weight:700;cursor:pointer;color:var(--ink);background:var(--yellow);border:1px solid #e7be4a;border-radius:12px;padding:.55rem .9rem}
+.primary{display:inline-block;text-decoration:none}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid #1747a0;outline-offset:4px}
+[hidden]{display:none!important}
+.wrap{width:min(1120px,calc(100% - 2rem));margin-inline:auto}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.85rem;flex-wrap:wrap}
+.brand{font-weight:850;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.2rem}
+nav a{padding:.35rem 0}
+#menu-toggle{display:none}
+main{padding-block:clamp(1.6rem,5vw,4rem)}
+section{margin-bottom:3.5rem}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(1rem,4vw,4rem)}
+h1,h2,h3,p{margin:0 0 .75rem}
+h1{font-size:clamp(2.5rem,6vw,4.6rem);line-height:1.08;letter-spacing:-.06em}
+h1 span{display:block;font-size:.39em;letter-spacing:0;margin-top:.5em;color:var(--blue)}
+h2{font-size:clamp(1.6rem,3vw,2.25rem)}
+.eyebrow{font-weight:800;color:var(--blue)}
+.note,figcaption{color:var(--muted);font-size:.9rem}
+figure{margin:0;min-width:0}
+.scene-frame{padding:52px 23px 22px;overflow:hidden;border-radius:24px;background:linear-gradient(150deg,#dceaff,#f4f8ff);border:1px solid var(--line)}
+.scene-motion svg{display:block;width:100%;height:auto}
+figcaption{margin-top:.75rem}
+#motion-toggle{margin-top:.65rem;background:#fff;border-color:#9fb8e5}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1rem}
+.card,dialog{border:1px solid var(--line);border-radius:20px;background:#fff;padding:1.25rem}
+.card{box-shadow:0 8px 22px #1b4d9210}
+.card small{display:block;font-weight:800;color:var(--blue);margin-bottom:.45rem}
+.card button{margin-top:.35rem}
+.timeline{padding-left:1.3rem}
+.timeline li{margin-bottom:.8rem}
+footer{background:#e5eeff;padding:1.3rem 0}
+dialog{color:var(--ink);width:min(34rem,calc(100% - 2rem));max-height:85vh}
+dialog::backdrop{background:#142e5880}
+@media(max-width:700px){
+.hero{grid-template-columns:1fr}
+#menu-toggle{display:block}
+nav{width:100%;flex-direction:column}
+.scene-frame{padding-inline:12px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#about">왕허란 · 포트폴리오</a>
+    <button id="menu-toggle" type="button" aria-controls="menu" aria-expanded="false">메뉴</button>
+    <nav id="menu" aria-label="주 메뉴">
+      <a href="#about">자기소개</a><a href="#projects">프로젝트</a>
+      <a href="#skills">기술</a><a href="#activities">활동</a><a href="#contact">연락처</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero" id="about" aria-labelledby="intro">
+    <div>
+      <p class="eyebrow">가톨릭대학교 경영정보학과</p>
+      <h1 id="intro">왕허란 <span>王鹤然</span></h1>
+      <p>데이터로 사람들이 콘텐츠를 발견하고 즐기는 과정을 이해하고 싶습니다. 분석 결과를 읽기 쉬운 시각화로 정리하고, 팀이 다음에 무엇을 실험할지 제안하는 일을 좋아합니다.</p>
+      <p><strong>목표 기업</strong> 콰이쇼우(快手) · 콘텐츠 데이터 분석 직무</p>
+      <p class="note">이 포트폴리오의 인물과 모든 경험은 가상으로 구성했습니다.</p>
+      <a class="primary" href="#projects">프로젝트 보기</a>
+    </div>
+    <figure>
+      <div class="scene-frame">
+        <div class="scene-motion">
+          <svg viewBox="0 0 440 310" role="img" aria-labelledby="scene-title">
+            <title id="scene-title">햇살과 무지개가 비치는 창가의 해바라기와 데이터 작업실</title>
+            <defs>
+              <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#fff7dc"/><stop offset="1" stop-color="#fbe4a6"/></linearGradient>
+              <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#9cc8ff"/><stop offset="1" stop-color="#e6f3ff"/></linearGradient>
+              <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#244171" flood-opacity=".22"/></filter>
+              <g id="petals" fill="#ffcf52">
+                <ellipse cy="-17" rx="7" ry="13"/><ellipse cy="17" rx="7" ry="13"/>
+                <ellipse cx="-17" rx="13" ry="7"/><ellipse cx="17" rx="13" ry="7"/>
+              </g>
+              <g id="flower"><use href="#petals"/><use href="#petals" transform="rotate(45)"/><circle r="12" fill="#945630"/><circle cx="-3" cy="-4" r="2.5" fill="#d28b51"/></g>
+            </defs>
+            <rect x="8" y="8" width="424" height="294" rx="26" fill="url(#wall)"/>
+            <g filter="url(#shadow)">
+              <rect x="116" y="28" width="204" height="148" rx="17" fill="#fffdf5"/>
+              <rect x="127" y="39" width="182" height="126" rx="10" fill="url(#sky)"/>
+              <g stroke="#fff1b0" stroke-width="3" stroke-linecap="round">
+                <path d="M270 45v4m0 40v5m-25-25h5m40 0h5m-42-17 4 4m26 26 4 4m0-34-4 4m-26 26-4 4"/>
+                <circle cx="270" cy="69" r="15" fill="#ffe184"/>
+              </g>
+              <g fill="none" stroke-width="7">
+                <path d="M141 139a67 67 0 0 1 134 0" stroke="#f5a4ac"/>
+                <path d="M148 139a60 60 0 0 1 120 0" stroke="#ffdb74"/>
+                <path d="M155 139a53 53 0 0 1 106 0" stroke="#9edac5"/>
+                <path d="M162 139a46 46 0 0 1 92 0" stroke="#ada9ee"/>
+              </g>
+              <path d="M218 40v125m-90-24h180" stroke="#fffdf5" stroke-width="7"/>
+            </g>
+            <path d="M319 157l82 67H277l-35-67z" fill="#fff8d2" opacity=".65"/>
+            <ellipse cx="222" cy="275" rx="182" ry="13" fill="#b58249" opacity=".19"/>
+            <rect x="38" y="248" width="364" height="23" rx="11" fill="#e4a870" filter="url(#shadow)"/>
+            <path d="M88 228v-62m0 44q-8-16-23-16 0 13 23 16m0-10q9-14 23-13-3 11-23 13" fill="#77ad7e" stroke="#508c61" stroke-width="4"/>
+            <use href="#flower" transform="translate(88 164)"/>
+            <path d="M71 221h34l-5 27H76z" fill="#789bde"/>
+            <g filter="url(#shadow)">
+              <rect x="147" y="170" width="144" height="73" rx="9" fill="#4167a6"/>
+              <rect x="156" y="179" width="126" height="53" rx="4" fill="#edf7ff"/>
+              <path d="M167 221h103" stroke="#b8cbea" stroke-width="2"/>
+              <path d="M178 221v-12m18 12v-22m18 22v-17m18 17v-28m18 28v-32" stroke="#5d8fdb" stroke-width="9"/>
+              <path d="M173 205l23-12 18 4 21-10 20 2" fill="none" stroke="#db9f28" stroke-width="3" stroke-linecap="round"/>
+              <path d="M135 243h168l-7 8H142z" fill="#769ce0"/>
+            </g>
+            <path d="M353 229l-13-42m13 42 20-42m-20 42v-50" fill="none" stroke="#628f6a" stroke-width="3"/>
+            <g fill="#efa6ba">
+              <circle cx="335" cy="184" r="6"/><circle cx="343" cy="180" r="6"/><circle cx="342" cy="189" r="6"/>
+              <circle cx="368" cy="185" r="6"/><circle cx="377" cy="181" r="6"/><circle cx="377" cy="190" r="6"/>
+            </g>
+            <circle cx="340" cy="185" r="3" fill="#ffe388"/><circle cx="374" cy="186" r="3" fill="#ffe388"/>
+            <use href="#flower" transform="translate(353 177) scale(.38)"/>
+            <path d="M344 215h19q-5 8 1 18t-10 15q-16-1-11-15t1-18" fill="#a9c9ef"/>
+          </svg>
+        </div>
+      </div>
+      <figcaption>창문과 햇살은 새로운 관점을, 무지개는 다양한 데이터의 연결을 뜻합니다. 해바라기와 꽃은 관찰과 작은 실험으로 성장하는 과정을, 화면 속 차트는 발견을 팀과 나누는 일을 표현합니다.</figcaption>
+      <button id="motion-toggle" type="button" aria-describedby="motion-status">움직임 일시 정지</button>
+      <span id="motion-status" class="note" aria-live="polite"></span>
+    </figure>
+  </section>
+  <section id="projects">
+    <h2>프로젝트</h2>
+    <div class="cards">
+      <article class="card">
+        <small>SQL · Python</small><h3>숏폼 시청 이탈 분석</h3>
+        <p>가상 시청 로그를 바탕으로 영상 길이별 시청 이탈을 살폈습니다.</p>
+        <button type="button" data-project="watch" aria-label="숏폼 시청 이탈 분석 자세히 보기">자세히 보기</button>
+      </article>
+      <article class="card">
+        <small>Excel · Tableau</small><h3>쇼핑 구매 전환 대시보드</h3>
+        <p>방문부터 결제까지의 단계를 대시보드에서 비교할 수 있게 구성했습니다.</p>
+        <button type="button" data-project="shop" aria-label="쇼핑 구매 전환 대시보드 자세히 보기">자세히 보기</button>
+      </article>
+      <article class="card">
+        <small>Figma · 데이터 시각화</small><h3>색으로 읽는 캠퍼스</h3>
+        <p>가상 설문을 바탕으로 학생들이 선호하는 교내 공간을 색으로 표현했습니다.</p>
+        <button type="button" data-project="art" aria-label="색으로 읽는 캠퍼스 자세히 보기">자세히 보기</button>
+      </article>
+    </div>
+  </section>
+  <section id="skills">
+    <h2>기술</h2>
+    <div class="cards">
+      <article class="card"><h3>데이터 분석</h3><p>SQL 집계와 조인, Python(pandas) 데이터 정제, Excel 피벗 테이블</p></article>
+      <article class="card"><h3>시각화</h3><p>Tableau 대시보드, Figma 프로토타입, 색상과 레이아웃 설계</p></article>
+      <article class="card"><h3>협업</h3><p>지표 정의 문서 작성, 분석 결과 발표, 피드백 반영</p></article>
+    </div>
+  </section>
+  <section id="activities">
+    <h2>활동 기록</h2>
+    <ul class="timeline">
+      <li><strong>알리바바 인턴십</strong> · 가상 실습에서 상품 카테고리별 구매 전환 지표를 정리하고 주간 보고서를 작성했습니다.</li>
+      <li><strong>전국 대학생 미술 혁신 대회(全国大学生美术创新大赛)</strong> · 팀 프로젝트 「색으로 읽는 캠퍼스」의 설문 설계와 전시 시안을 맡았습니다.</li>
+    </ul>
+  </section>
+  <section id="contact">
+    <h2>연락처</h2>
+    <a href="mailto:seoha@example.com">seoha@example.com</a>
+    <p class="note">포트폴리오에 사용된 예시 이메일입니다.</p>
+  </section>
+</main>
+<footer><p class="wrap">왕허란(王鹤然) · 가상 인물 포트폴리오</p></footer>
+<dialog id="project-dialog" aria-labelledby="project-title">
+  <h2 id="project-title"></h2>
+  <p id="project-description"></p>
+  <form method="dialog"><button autofocus>닫기</button></form>
+</dialog>
+<script>
+const menu = document.querySelector('#menu');
+const menuToggle = document.querySelector('#menu-toggle');
+const narrow = matchMedia('(max-width: 700px)');
+
+function setMenu(open) {
+  menu.hidden = narrow.matches && !open;
+  menuToggle.setAttribute('aria-expanded', String(open));
+}
+setMenu(false);
+narrow.addEventListener('change', () => setMenu(false));
+menuToggle.addEventListener('click', () => setMenu(menu.hidden));
+menu.addEventListener('click', event => {
+  if (!event.target.closest('a') || !narrow.matches) return;
+  setMenu(false);
+  const section = document.querySelector(event.target.closest('a').hash);
+  section.tabIndex = -1;
+  section.focus({preventScroll: true});
+});
+document.querySelector('header').addEventListener('keydown', event => {
+  if (event.key === 'Escape' && narrow.matches && !menu.hidden) {
+    setMenu(false);
+    menuToggle.focus();
+  }
+});
+
+const projects = {
+  watch: '가상 시청 로그를 영상 길이별로 나누고, 재생 시작 건수를 기준으로 초반 이탈률과 완주율을 계산했습니다. 결과를 차트로 비교해 첫 3초의 오프닝을 바꿔 보는 실험을 제안했습니다.',
+  shop: '가상 구매 데이터를 방문, 장바구니, 결제 단계로 정리했습니다. 상품군과 유입 경로별 전환율을 필터로 비교하고, 팀원이 같은 기준으로 수치를 읽을 수 있도록 지표 정의를 기록했습니다.',
+  art: '학생들이 공간을 이용하는 목적과 시간대를 가상 설문으로 수집했습니다. 장소별 응답을 색과 패턴으로 시각화하고, 범례와 색 대비를 조정해 전시용 시안을 완성했습니다.'
+};
+const dialog = document.querySelector('#project-dialog');
+for (const button of document.querySelectorAll('[data-project]')) {
+  button.addEventListener('click', () => {
+    document.querySelector('#project-title').textContent = button.closest('article').querySelector('h3').textContent;
+    document.querySelector('#project-description').textContent = projects[button.dataset.project];
+    dialog.showModal();
+  });
+}
+
+const scene = document.querySelector('.scene-motion');
+const motionToggle = document.querySelector('#motion-toggle');
+const motionStatus = document.querySelector('#motion-status');
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const desktopPointer = matchMedia('(min-width: 701px) and (hover: hover) and (pointer: fine)');
+let paused = false;
+let frame = null;
+let previousTime = null;
+let elapsed = 0;
+let pointerX = 0;
+let pointerY = 0;
+let x = 0;
+let y = 0;
+let lift = 0;
+
+function resetPointer() {
+  pointerX = 0;
+  pointerY = 0;
+}
+
+function animate(time) {
+  const delta = previousTime === null ? 0 : time - previousTime;
+  previousTime = time;
+  elapsed = (elapsed + delta) % 25000;
+  const blend = 1 - Math.exp(-delta / 145);
+  const floatY = 15 * Math.sin(elapsed / 25000 * 2 * Math.PI);
+  x += (pointerX - x) * blend;
+  y += (pointerY - y) * blend;
+  const scrollTarget = -Math.min(30, Math.max(0, window.scrollY) / 12);
+  lift += (scrollTarget - lift) * blend;
+  const tilt = Math.max(-5, Math.min(5, x * 5));
+  scene.style.transform = 'translate(' + x * 7 + 'px,' + (floatY + lift + y * 4) + 'px) rotate(' + tilt + 'deg)';
+  frame = requestAnimationFrame(animate);
+}
+
+function syncMotion() {
+  if (frame !== null) cancelAnimationFrame(frame);
+  frame = null;
+  previousTime = null;
+  motionToggle.disabled = reduced.matches;
+  motionToggle.textContent = paused ? '움직임 다시 시작' : '움직임 일시 정지';
+  motionStatus.textContent = reduced.matches ? ' 시스템의 동작 줄이기 설정을 적용했습니다.' : '';
+  if (reduced.matches) {
+    scene.style.removeProperty('transform');
+    resetPointer();
+    x = y = lift = elapsed = 0;
+  }
+  if (document.hidden) resetPointer();
+  if (!paused && !reduced.matches && !document.hidden) frame = requestAnimationFrame(animate);
+}
+
+window.addEventListener('pointermove', event => {
+  if (frame === null || !desktopPointer.matches || event.pointerType !== 'mouse') return;
+  pointerX = Math.max(-1, Math.min(1, event.clientX / innerWidth * 2 - 1));
+  pointerY = Math.max(-1, Math.min(1, event.clientY / innerHeight * 2 - 1));
+}, {passive: true});
+document.documentElement.addEventListener('pointerleave', resetPointer);
+window.addEventListener('blur', resetPointer);
+desktopPointer.addEventListener('change', () => {
+  resetPointer();
+  x = y = 0;
+});
+motionToggle.addEventListener('click', () => {
+  paused = !paused;
+  resetPointer();
+  syncMotion();
+});
+reduced.addEventListener('change', syncMotion);
+document.addEventListener('visibilitychange', syncMotion);
+syncMotion();
+</script>
+</body>
+</html>
